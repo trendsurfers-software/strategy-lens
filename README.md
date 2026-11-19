@@ -1,6 +1,6 @@
 # StrategyLens
 
-> Free, private, browser-based analysis for your MetaTrader 5 backtests and trading history — your data never leaves your device.
+> Free, browser-based analysis for your MetaTrader 5 backtests and trading history. Calculations run in your browser.
 
 **▶ Open it now: [strategy-lens.app](https://strategy-lens.app)** &nbsp;·&nbsp; a [TrendSurfers](https://trendsurfers.io) product
 
@@ -10,9 +10,9 @@
 
 ## What is StrategyLens?
 
-StrategyLens turns raw MetaTrader 5 Strategy Tester reports and account history into clear, institutional-grade analytics — right in your browser. Drop in a report and instantly see the numbers that actually matter: risk-adjusted return, drawdown, expectancy, and dozens more, computed to the precision professional analysts expect.
+StrategyLens turns raw MetaTrader 5 Strategy Tester reports and account history into clear analytics — right in your browser. Drop in a report and see key numbers such as risk-adjusted return, drawdown, expectancy, and dozens more.
 
-**100% local processing.** Every calculation runs on your own device via WebAssembly. Nothing is uploaded, nothing is stored on a server — close the tab and it's gone. Your strategies stay yours.
+**Calculations run in your browser.** Report data leaves your device only when you publish a share, download a package or send results to an AI assistant you choose.
 
 **Free to use.** No account required to analyze. Open the app, drag in a report, done.
 
@@ -20,9 +20,9 @@ StrategyLens turns raw MetaTrader 5 Strategy Tester reports and account history 
 
 ## Why traders use it
 
-- 🔒 **Private by design** — local processing; your reports never leave your browser.
+- 💻 **Calculations in your browser** — report data leaves your device only when you publish a share, download a package or send results to an AI assistant you choose.
 - ⚡ **Instant** — drag a `.htm` or `.xlsx` report in and get a full dashboard in seconds.
-- 📊 **Institutional-grade metrics** — Sharpe, SQN, Profit Factor, Calmar, Stability, Expectancy, R-Expectancy, drawdown in both $ and %, average holding time, and many more.
+- 📊 **Standard metrics** — calculated in your browser: Sharpe, SQN, Profit Factor, Calmar, Stability, Expectancy, R-Expectancy, drawdown in both $ and %, average holding time, and many more.
 - 🧩 **Build portfolios** — combine strategies and see merged equity, true portfolio drawdown, and correlation.
 - 🏦 **Prop-firm ready** — check a strategy against 60+ prop-firm rule sets (FTMO, The5ers, FundedNext, and more) before you risk an evaluation.
 - 🎲 **Stress-test** — Monte Carlo, What-If, and Money-Management labs.
